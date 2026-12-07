@@ -37,7 +37,7 @@ jobs:
         persist-credentials: false
 
     - name: "Validate pushed tag"
-      uses: lfreleng-actions/tag-validate-action@5fe13995d906ebbcac44f9b5cbdfdf91564ed540 # v1.1.13
+      uses: lfreleng-actions/tag-validate-action@002348a258210065febb917602577a9f7664401f # v1.1.14
       with:
         require_type: semver
         require_signed: ssh
